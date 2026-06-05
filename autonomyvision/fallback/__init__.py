@@ -1,1 +1,2 @@
-"""Fallback — minimal-risk manoeuvre planner, mirrors PlusAI's Fallback system."""
+"""Fallback — minimal-risk manoeuvre state machine, mirrors PlusAI's Fallback system."""
+from autonomyvision.fallback.state_machine import FallbackMonitor, FallbackState, FallbackDecision
