@@ -1,0 +1,22 @@
+{
+  "bag_id": "325cef682f064c55a255f2625c533b75",
+  "scene_name": "scene-0916",
+  "location": "singapore-queenstown",
+  "scene_type": "normal",
+  "secondary_tags": [
+    "pedestrian_dense",
+    "high_density"
+  ],
+  "n_frames": 41,
+  "duration_seconds": 19.900506019592285,
+  "total_objects": 2764,
+  "avg_objects_per_frame": 67.41,
+  "vehicle_count": 1979,
+  "pedestrian_count": 427,
+  "cyclist_count": 272,
+  "truck_count": 86,
+  "scr_pass": null,
+  "amp_frames": null,
+  "intervention_count": 0,
+  "notes": ""
+}

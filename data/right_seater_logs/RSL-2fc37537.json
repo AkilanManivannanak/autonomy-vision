@@ -1,0 +1,17 @@
+{
+  "entry_id": "RSL-2fc37537",
+  "bag_id": "2fc3753772e241f2ab2cd16a784cc680",
+  "scene_name": "scene-0757",
+  "scene_type": "normal",
+  "timestamp_utc": "2025-08-12T18:36:02Z",
+  "driver_id": "RS-07",
+  "location": "boston-seaport",
+  "observation": "Merge onto I-35 handled autonomously. Speed matched to traffic within 2 seconds.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "pedestrian_dense"
+  ],
+  "odometer_miles": 35208.8
+}

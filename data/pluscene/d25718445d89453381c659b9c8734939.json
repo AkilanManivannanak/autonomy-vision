@@ -1,0 +1,23 @@
+{
+  "bag_id": "d25718445d89453381c659b9c8734939",
+  "scene_name": "scene-1077",
+  "location": "singapore-hollandvillage",
+  "scene_type": "construction_zone",
+  "secondary_tags": [
+    "construction",
+    "high_density",
+    "night_driving"
+  ],
+  "n_frames": 41,
+  "duration_seconds": 19.950247049331665,
+  "total_objects": 776,
+  "avg_objects_per_frame": 18.93,
+  "vehicle_count": 764,
+  "pedestrian_count": 0,
+  "cyclist_count": 12,
+  "truck_count": 0,
+  "scr_pass": null,
+  "amp_frames": null,
+  "intervention_count": 0,
+  "notes": ""
+}

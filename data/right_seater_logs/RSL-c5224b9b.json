@@ -1,0 +1,20 @@
+{
+  "entry_id": "RSL-c5224b9b",
+  "bag_id": "c5224b9b454b4ded9b5d2d2634bbda8a",
+  "scene_name": "scene-0796",
+  "scene_type": "construction_zone",
+  "timestamp_utc": "2025-06-19T06:37:39Z",
+  "driver_id": "RS-11",
+  "location": "singapore-queenstown",
+  "observation": "Rush hour segment: stop-and-go at 15 mph. System smooth in ACC mode. 12 cut-ins detected; 12 handled autonomously.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "construction",
+    "pedestrian_dense",
+    "high_density",
+    "construction_zone"
+  ],
+  "odometer_miles": 6008.3
+}

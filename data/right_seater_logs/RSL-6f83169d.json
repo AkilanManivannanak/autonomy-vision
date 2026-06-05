@@ -1,0 +1,19 @@
+{
+  "entry_id": "RSL-6f83169d",
+  "bag_id": "6f83169d067343658251f72e1dd17dbc",
+  "scene_name": "scene-0553",
+  "scene_type": "normal",
+  "timestamp_utc": "2025-06-20T17:19:18Z",
+  "driver_id": "RS-19",
+  "location": "boston-seaport",
+  "observation": "Rush hour segment: stop-and-go at 15 mph. System smooth in ACC mode. 12 cut-ins detected; 12 handled autonomously.",
+  "intervention": true,
+  "intervention_reason": "System requested remote assistance \u2014 ambiguous merge scenario",
+  "severity": "low",
+  "tags": [
+    "pedestrian_dense",
+    "high_density",
+    "intervention"
+  ],
+  "odometer_miles": 2300.3
+}

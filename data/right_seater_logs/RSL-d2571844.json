@@ -1,0 +1,20 @@
+{
+  "entry_id": "RSL-d2571844",
+  "bag_id": "d25718445d89453381c659b9c8734939",
+  "scene_name": "scene-1077",
+  "scene_type": "construction_zone",
+  "timestamp_utc": "2025-07-16T00:27:22Z",
+  "driver_id": "RS-14",
+  "location": "singapore-hollandvillage",
+  "observation": "Dense urban-adjacent traffic. 18 objects tracked simultaneously. System latency nominal. No intervention.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "construction",
+    "high_density",
+    "night_driving",
+    "construction_zone"
+  ],
+  "odometer_miles": 4861.2
+}

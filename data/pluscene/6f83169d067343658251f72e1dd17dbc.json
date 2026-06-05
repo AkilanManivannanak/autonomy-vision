@@ -1,0 +1,22 @@
+{
+  "bag_id": "6f83169d067343658251f72e1dd17dbc",
+  "scene_name": "scene-0553",
+  "location": "boston-seaport",
+  "scene_type": "normal",
+  "secondary_tags": [
+    "pedestrian_dense",
+    "high_density"
+  ],
+  "n_frames": 41,
+  "duration_seconds": 19.90048909187317,
+  "total_objects": 1461,
+  "avg_objects_per_frame": 35.63,
+  "vehicle_count": 852,
+  "pedestrian_count": 464,
+  "cyclist_count": 28,
+  "truck_count": 117,
+  "scr_pass": null,
+  "amp_frames": null,
+  "intervention_count": 0,
+  "notes": ""
+}

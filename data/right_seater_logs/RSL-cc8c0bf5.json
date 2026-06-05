@@ -1,0 +1,20 @@
+{
+  "entry_id": "RSL-cc8c0bf5",
+  "bag_id": "cc8c0bf57f984915a77078b10eb33198",
+  "scene_name": "scene-0061",
+  "scene_type": "construction_zone",
+  "timestamp_utc": "2025-08-02T03:06:03Z",
+  "driver_id": "RS-07",
+  "location": "singapore-onenorth",
+  "observation": "High density: 3 concurrent lane changes by other vehicles. System held lane and adjusted speed. Right-seater alert but no intervention.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "construction",
+    "pedestrian_dense",
+    "high_density",
+    "construction_zone"
+  ],
+  "odometer_miles": 11937.3
+}

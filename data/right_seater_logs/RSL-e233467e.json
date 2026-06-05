@@ -1,0 +1,20 @@
+{
+  "entry_id": "RSL-e233467e",
+  "bag_id": "e233467e827140efa4b42d2b4c435855",
+  "scene_name": "scene-1100",
+  "scene_type": "night_driving",
+  "timestamp_utc": "2025-07-26T10:31:35Z",
+  "driver_id": "RS-11",
+  "location": "singapore-hollandvillage",
+  "observation": "High density: 3 concurrent lane changes by other vehicles. System held lane and adjusted speed. Right-seater alert but no intervention.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "pedestrian_dense",
+    "high_density",
+    "night_driving",
+    "night_driving"
+  ],
+  "odometer_miles": 49275.9
+}

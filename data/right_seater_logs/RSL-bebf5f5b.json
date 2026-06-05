@@ -1,0 +1,18 @@
+{
+  "entry_id": "RSL-bebf5f5b",
+  "bag_id": "bebf5f5b2a674631ab5c88fd1aa9e87a",
+  "scene_name": "scene-0655",
+  "scene_type": "normal",
+  "timestamp_utc": "2025-07-29T18:38:59Z",
+  "driver_id": "RS-14",
+  "location": "boston-seaport",
+  "observation": "Dense urban-adjacent traffic. 18 objects tracked simultaneously. System latency nominal. No intervention.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "pedestrian_dense",
+    "high_density"
+  ],
+  "odometer_miles": 11801.6
+}

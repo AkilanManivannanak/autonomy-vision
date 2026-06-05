@@ -1,0 +1,20 @@
+{
+  "entry_id": "RSL-de7d80a1",
+  "bag_id": "de7d80a1f5fb4c3e82ce8a4f213b450a",
+  "scene_name": "scene-1094",
+  "scene_type": "night_driving",
+  "timestamp_utc": "2025-07-22T21:02:22Z",
+  "driver_id": "RS-11",
+  "location": "singapore-hollandvillage",
+  "observation": "Rush hour segment: stop-and-go at 15 mph. System smooth in ACC mode. 12 cut-ins detected; 12 handled autonomously.",
+  "intervention": false,
+  "intervention_reason": null,
+  "severity": "none",
+  "tags": [
+    "pedestrian_dense",
+    "high_density",
+    "night_driving",
+    "night_driving"
+  ],
+  "odometer_miles": 29290.3
+}

@@ -1,0 +1,23 @@
+{
+  "bag_id": "e233467e827140efa4b42d2b4c435855",
+  "scene_name": "scene-1100",
+  "location": "singapore-hollandvillage",
+  "scene_type": "night_driving",
+  "secondary_tags": [
+    "pedestrian_dense",
+    "high_density",
+    "night_driving"
+  ],
+  "n_frames": 40,
+  "duration_seconds": 19.499052047729492,
+  "total_objects": 1057,
+  "avg_objects_per_frame": 26.43,
+  "vehicle_count": 554,
+  "pedestrian_count": 402,
+  "cyclist_count": 101,
+  "truck_count": 0,
+  "scr_pass": null,
+  "amp_frames": null,
+  "intervention_count": 0,
+  "notes": ""
+}

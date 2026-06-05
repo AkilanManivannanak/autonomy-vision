@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+data/nuscenes/
+data/chroma/
+*.ckpt
+*.pt
+*.pth
+.DS_Store
+dashboard/dist/
+.env

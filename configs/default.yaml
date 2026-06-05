@@ -1,0 +1,57 @@
+project: autonomyvision
+version: "0.1.0"
+
+data:
+  nuscenes_root: ./data/nuscenes
+  version: v1.0-mini
+  split: val
+  num_workers: 4
+
+reflex_perception:
+  img_feature_dim: 64
+  bev_x_range: [-51.2, 51.2]
+  bev_y_range: [-51.2, 51.2]
+  bev_resolution: 0.2
+  lidar_voxel_size: [0.1, 0.1, 0.2]
+  lidar_max_points_per_voxel: 32
+
+reflex_forecasting:
+  d_model: 256
+  n_heads: 8
+  n_layers: 4
+  n_future_steps: 12
+  n_modes: 3
+  dt: 0.5
+
+reasoning:
+  model_id: llava-hf/llava-1.5-7b-hf
+  device: cpu
+  max_new_tokens: 128
+  meta_action_classes:
+    - normal
+    - construction_zone
+    - emergency_vehicle
+    - slow_vehicle_ahead
+    - lane_change_required
+    - night_driving
+
+guardrails:
+  min_ttc_seconds: 2.5
+  max_lateral_accel: 3.0
+  max_longitudinal_decel: 6.0
+  safe_follow_distance: 15.0
+
+kpi_targets:
+  scr: 0.901
+  amp: 0.992
+  raft: 0.790
+
+training:
+  batch_size: 4
+  lr: 1.0e-4
+  epochs: 30
+  device: mps
+
+wandb:
+  project: autonomyvision
+  entity: null

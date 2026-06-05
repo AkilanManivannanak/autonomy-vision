@@ -1,0 +1,23 @@
+{
+  "bag_id": "c5224b9b454b4ded9b5d2d2634bbda8a",
+  "scene_name": "scene-0796",
+  "location": "singapore-queenstown",
+  "scene_type": "construction_zone",
+  "secondary_tags": [
+    "construction",
+    "pedestrian_dense",
+    "high_density"
+  ],
+  "n_frames": 40,
+  "duration_seconds": 19.599674940109253,
+  "total_objects": 760,
+  "avg_objects_per_frame": 19.0,
+  "vehicle_count": 547,
+  "pedestrian_count": 165,
+  "cyclist_count": 19,
+  "truck_count": 29,
+  "scr_pass": null,
+  "amp_frames": null,
+  "intervention_count": 0,
+  "notes": ""
+}
